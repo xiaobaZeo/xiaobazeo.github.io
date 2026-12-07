@@ -66,7 +66,10 @@ h3 { font-size: 1.125rem; font-weight: 600; }
 .focus-item p { margin: 0; color: var(--muted); }
 #experience .section-number { grid-column: 1 / -1; grid-row: 1; padding-top: 0; margin-bottom: 12px; }
 #experience .section-heading h2 { grid-column: 1 / -1; grid-row: 2; margin-bottom: 32px; }
-.experience-body { grid-column: 1 / -1; grid-row: 3; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 40px; }
+.experience-latest, .experience-body { grid-column: 1 / -1; }
+.experience-latest { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+.experience-latest time { color: var(--muted); }
+.experience-body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 40px; }
 .experience-employer { min-width: 0; padding-right: 40px; border-right: 1px solid var(--rule); }
 .experience-company { margin: 0 0 6px; font-size: 1.5rem; }
 .experience-department, .experience-role { margin: 0; }
