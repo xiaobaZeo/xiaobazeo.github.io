@@ -66,16 +66,16 @@ h3 { font-size: 1.125rem; font-weight: 600; }
 .focus-item p { margin: 0; color: var(--muted); }
 #experience .section-number { grid-column: 1 / -1; grid-row: 1; padding-top: 0; margin-bottom: 12px; }
 #experience .section-heading h2 { grid-column: 1 / -1; grid-row: 2; margin-bottom: 32px; }
-.experience-latest, .experience-body { grid-column: 1 / -1; }
-.experience-latest { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
-.experience-latest time { color: var(--muted); }
-.experience-body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 40px; }
-.experience-employer { min-width: 0; padding-right: 40px; border-right: 1px solid var(--rule); }
+.experience-body { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 40px; }
+.experience-body + .experience-body { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.experience-employer { min-width: 0; padding-right: 40px; }
+.experience-employer:not(:only-child) { border-right: 1px solid var(--rule); }
 .experience-company { margin: 0 0 6px; font-size: 1.5rem; }
 .experience-department, .experience-role { margin: 0; }
 .experience-department { color: var(--muted); }
 .experience-role { font-weight: 600; }
 .experience-meta { margin: 24px 0; padding-block: 20px; border-top: 2px solid var(--burgundy); border-bottom: 1px solid var(--rule); }
+.experience-meta:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
 .experience-meta > div { display: grid; gap: 4px; }
 .experience-meta dt { color: var(--muted); font-size: 0.8rem; }
 .experience-meta dd { margin: 0; }
@@ -216,7 +216,8 @@ figure.highlight pre, .post-content pre { margin: 0; padding: var(--space-4); }
   .focus-grid { grid-template-columns: 1fr; gap: 20px; }
   .focus-item + .focus-item { border-left: 0; border-top: 1px solid var(--rule); padding: 20px 0 0; }
   .experience-body { grid-template-columns: 1fr; gap: 28px; }
-  .experience-employer { padding: 0 0 28px; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .experience-employer { padding-right: 0; }
+  .experience-employer:not(:only-child) { padding-bottom: 28px; border-right: 0; border-bottom: 1px solid var(--rule); }
   .project-list { padding-left: 28px; }
   .project-row { padding-bottom: 24px; }
   .project-row::before { left: -35px; }
